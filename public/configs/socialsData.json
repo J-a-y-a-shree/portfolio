@@ -1,0 +1,52 @@
+[
+  {
+    "pos": { "x": 300, "y": 250 },
+    "name": "GitHub",
+    "description": "The graveyard of good intentions lives here—starring yours truly.",
+    "link": "https://github.com/J-a-y-a-shree",
+    "logoData": { "name": "github-logo", "width": 228.6, "height": 179.5 }
+  },
+  {
+    "pos": { "x": 500, "y": 250 },
+    "name": "Leetcode",
+    "description": "Not as many problems solved as Sharma ji’s son, but I cry just as hard.",
+    "link": "https://leetcode.com/u/_Jaya_",
+    "logoData": {
+      "name": "youtube-logo",
+      "width": 128,
+      "height": 128
+    }
+  },
+  {
+    "pos": { "x": 700, "y": 250 },
+    "name": "LinkedIn",
+    "description": "Scroll through my professional alter ego—she’s much more employable.",
+    "link": "https://www.linkedin.com/in/jayashree-sridharan-a50472262",
+    "logoData": {
+      "name": "x-logo",
+      "width": 128,
+      "height": 128
+    }
+  },
+  {
+    "pos": { "x": 900, "y": 250 },
+    "name": "Resume",
+    "description": "Like this site, but flatter, sadder, and with fewer cats.",
+    "link": "https://drive.google.com/file/d/10_LNsKJT-rf1EECnaLrG_Qy_nY6yzBnY/view?usp=sharing",
+    "logoData": {
+      "name": "substack-logo",
+      "width": 128,
+      "height": 128
+    }
+  },
+  {
+    "pos": { "x": 1100, "y": 250 },
+    "name": "Email",
+    "address": "sjayashree15102002@gmail.com",
+    "logoData": {
+      "name": "email-logo",
+      "width": 128,
+      "height": 128
+    }
+  }
+]

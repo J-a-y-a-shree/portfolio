@@ -1,0 +1,15 @@
+[
+  {
+    "pos": { "x": 150, "y": -100 },
+    "cardHeight": 675,
+    "roleData": {
+      "title": "SAMSUNG E&A",
+      "description": "• Analyzed 300+ P&ID sheets across process units to identify heating requirements and constraints.\n• Developed a heater-selection proposal segregating electric vs. steam heaters based on process conditions, utility availability, area classification, response time, O&M considerations, and control philosophy.\n• Produced a clear rationale and tagging list for each heater application, reducing ambiguity for FEED/detail design teams.\n• Coordinated with process, piping, mechanical, electrical, and controls stakeholders to validate heater duty, electrical loads, steam/condensate routing, and interlocks.\n• Built familiarity with DCS/telecom architectures (fiber backbones, control/field interfaces) and F&G design considerations, improving cross-disciplinary communication during reviews.\n• Worked hands-on in AutoCAD to read, mark up, and update drawings (P&IDs, layouts), maintaining revision control and drafting standards.\n• Attended structured trainings on Hazardous Area Classification, Fire & Gas (F&G) systems, Distributed Control Systems (DCS), and optical-fiber telecom; applied the concepts during design reviews.",
+      "company": {
+        "name": "Engineer 1",
+        "startDate": "(August-2025",
+        "endDate": "Present)"
+      }
+    }
+  }
+]
